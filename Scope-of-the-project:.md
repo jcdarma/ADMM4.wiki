@@ -1,5 +1,3 @@
-Scope of the project:
-
 Simple, robust ArmA 3 mission for largely unattended public server usage.
 
 - Provide a choice of starting points (FOBs) to players
