@@ -11,3 +11,17 @@ main mission objective: 20
 
 
 **total: 81**
+
+
+# case: 3-? players
+
+Budget for static fortifications: ~?? (average of 5 per fortification = ? fortifications)
+
+Budget for vehicle patrols: ? (?x? in ? vehicle) around objective
+
+Budget for inf patrols: ?? (?x6) around objective
+
+main mission objective: ??
+
+
+**total: ??**
